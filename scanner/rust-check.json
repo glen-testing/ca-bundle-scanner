@@ -1,0 +1,46 @@
+{
+ "exceptions": [
+  {
+   "rule": "TEST-1",
+   "match": "test fp_cargo_dev_dependency_not_reported is ignored",
+   "reason": "Needs network access (package registries), as its ignore note says. Run by hand.",
+   "agreed": "2026-12-26"
+  },
+  {
+   "rule": "TEST-1",
+   "match": "test fp_requirements_without_bundler is ignored",
+   "reason": "Needs network access (package registries), as its ignore note says. Run by hand.",
+   "agreed": "2026-12-26"
+  },
+  {
+   "rule": "TEST-1",
+   "match": "test n14_tp_fp_online_certifi_and_botocore is ignored",
+   "reason": "Needs network access (package registries), as its ignore note says. Run by hand.",
+   "agreed": "2026-12-26"
+  },
+  {
+   "rule": "TEST-1",
+   "match": "test n14_tp_fp_online_ruby_php_hex_perl is ignored",
+   "reason": "Needs network access (package registries), as its ignore note says. Run by hand.",
+   "agreed": "2026-12-26"
+  },
+  {
+   "rule": "TEST-1",
+   "match": "test n14_tp_online_webpki_roots_versions is ignored",
+   "reason": "Needs network access (package registries), as its ignore note says. Run by hand.",
+   "agreed": "2026-12-26"
+  },
+  {
+   "rule": "TEST-1",
+   "match": "test tp_cargo_metadata_runtime_path is ignored",
+   "reason": "Needs network access (package registries), as its ignore note says. Run by hand.",
+   "agreed": "2026-12-26"
+  },
+  {
+   "rule": "TEST-1",
+   "match": "test tp_requests_only_resolves_to_certifi is ignored",
+   "reason": "Needs network access (package registries), as its ignore note says. Run by hand.",
+   "agreed": "2026-12-26"
+  }
+ ]
+}
