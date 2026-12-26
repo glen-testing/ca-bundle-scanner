@@ -168,9 +168,9 @@ when nothing else was found), and the part already decompressed is scanned.
 ## Development
 
     cd scanner
-    cargo fmt --all --check && cargo clippy --release --workspace --all-targets -- -D warnings
-    cargo test --release --workspace                    # unit + end-to-end tests, no network
-    cargo test --release --workspace -- --include-ignored  # plus registry/PyPI tests (network, uv)
+    cargo fmt --all --check && cargo clippy --locked --release --workspace --all-targets -- -D warnings
+    cargo test --locked --release --workspace                    # unit + end-to-end tests, no network
+    cargo test --locked --release --workspace -- --include-ignored  # plus registry/PyPI tests (network, uv)
     tests/data/gen.sh               # regenerate OpenSSL-built test fixtures
     scripts/refresh-certs.sh        # re-download built-in certs from crt.sh and compare
 
